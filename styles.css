@@ -1,0 +1,9 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-width: 0; background: #fff; }
+body { font-family: Arial, "Noto Sans KR", sans-serif; color: #111; }
+.notice { position: sticky; top: 0; z-index: 2; padding: 8px 16px; background: #111; color: #fff; text-align: center; font-size: 12px; line-height: 1.4; }
+.reference-flow { width: 100%; overflow: hidden; }
+.reference-flow img { display: block; width: 100%; height: auto; margin: 0; border: 0; }
+@media (max-width: 640px) { .notice { font-size: 10px; padding: 6px 10px; } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
